@@ -4,6 +4,17 @@ This is a standalone repository of user-installed extensions for compatible
 reading apps. It is not part of an application binary and it does not contain
 or host a book catalog.
 
+## Repository safety
+
+Public visibility allows people to inspect and fork this code, but it does not
+give them permission to change this repository. Only the maintainer can approve
+and merge changes. Contributions must pass automated checks and arrive through
+a pull request; the protected `main` branch is the release source.
+
+Extensions in this repository must not contain books, credentials, DRM or
+paywall bypasses, challenge-bypass code, or embedded copies of restricted
+material. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full acceptance rules.
+
 ## Archive of Our Own (AO3)
 
 The first source supports public AO3 works:
@@ -26,7 +37,7 @@ The source never asks for or stores an AO3 username or password.
 ## Local development
 
 ```bash
-npm install
+npm ci
 npm run check
 npm run serve
 ```
@@ -66,3 +77,11 @@ based on the public HTML structure in the open-source OTW Archive application.
 This project is not affiliated with or endorsed by the Organization for
 Transformative Works or Archive of Our Own. AO3 names and marks belong to their
 respective owner.
+
+## Contributing, security, and license
+
+- Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing a change.
+- Report vulnerabilities privately using [SECURITY.md](SECURITY.md).
+- Project decisions and merge authority are described in
+  [GOVERNANCE.md](GOVERNANCE.md).
+- The source code is available under the [MIT License](LICENSE).
