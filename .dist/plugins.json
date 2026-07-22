@@ -1,0 +1,11 @@
+[
+  {
+    "id": "archiveofourown_lnheaven",
+    "name": "Archive of Our Own (AO3)",
+    "site": "https://archiveofourown.org/",
+    "lang": "English",
+    "version": "0.1.3",
+    "url": "https://raw.githubusercontent.com/yes2danny/Reader-Source-Extensions/main/dist/ao3.js",
+    "iconUrl": "https://archiveofourown.org/favicon.ico"
+  }
+]
