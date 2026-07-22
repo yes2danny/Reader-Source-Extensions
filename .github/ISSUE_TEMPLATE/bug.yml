@@ -1,0 +1,53 @@
+name: Bug report
+description: Report a reproducible source, parser, or build problem.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not report vulnerabilities or include credentials here. Follow SECURITY.md for private reporting.
+  - type: input
+    id: source
+    attributes:
+      label: Source and version
+      description: For example, Archive of Our Own 0.1.3.
+    validations:
+      required: true
+  - type: input
+    id: reader
+    attributes:
+      label: Reader and platform
+      description: Include the reader version and operating system when known.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Give the smallest reliable sequence that demonstrates the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Redact credentials, personal data, and copyrighted text from logs or screenshots.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues for this problem.
+          required: true
+        - label: This report does not request bypassing login, paywalls, DRM, CAPTCHAs, or site controls.
+          required: true
