@@ -48,17 +48,18 @@ The local Simulator repository URL is:
 http://127.0.0.1:4173/.dist/plugins.min.json
 ```
 
-For a physical device on the same network, rebuild the manifest with the Mac's
-LAN address before starting the server:
+The server listens on loopback by default. For a physical device on the
+same trusted network, replace the example IP with your Mac’s LAN IPv4 address.
+This makes the built files available on that interface until you stop the server.
 
 ```bash
-SOURCE_BASE_URL=http://192.168.1.10:4173 npm run build
-npm run serve
+SOURCE_HOST=192.168.1.10 SOURCE_PORT=4173 npm run serve
 ```
 
-Replace the example address with the Mac's actual LAN address. Compatible apps
-should still show their normal repository acknowledgement and source trust
-review.
+Paste the printed repository URL into the reader. Both local manifests point
+to the running server, even on a custom port. Switching devices requires no
+rebuild and serving never edits release files. Rebuild after source edits.
+Compatible apps should still show their normal trust review.
 
 ## Install from GitHub
 
